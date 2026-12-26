@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="guia-formato" content="2.1">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Universidade 2030 — formado, mas em qual profissão?</title>
 <meta name="description" content="Quem entra na faculdade em 2027 se forma por volta de 2030. Veja o que da sua profissão pode sumir e monte um segundo caminho, sem largar o curso. Grátis.">
 <meta property="og:title" content="Você se forma em 2030. A profissão ainda vai estar lá?">
-<meta property="og:description" content="Faça o raio-x da sua profissão e monte o segundo caminho. Grátis no inema.club.">
-<meta property="og:image" content="https://inematds.github.io/universidade-2030/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/universidade-2030/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/universidade-2030/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/universidade-2030/guia/es/">
+<meta property="og:description" content="Faça o raio-x da sua profissão e monte o segundo caminho. Grátis no arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -19,18 +20,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -41,7 +42,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -55,7 +56,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -68,11 +69,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -241,7 +242,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -319,7 +320,7 @@ h4,h5{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.2;letter-spac
 .p-tit:focus{outline:none}
 .resposta{font-size:clamp(1.15rem,1.9vw,1.35rem);line-height:1.5;max-width:36em;margin:16px 0 34px}
 .resposta b{color:var(--amb-t)}
-body.light .resposta b{background:linear-gradient(transparent 62%,#FACC15 62%)}
+body.light .resposta b{background:linear-gradient(transparent 62%,#6C67BD 62%)}
 .parte h4{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
 
 /* o desenho em que a pessoa mexe */
@@ -501,9 +502,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
   <span class="marca">
     <a class="logo" href="#top">🎓 Universidade 2030</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-universidade-2030" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções"><a href="#quem">Por onde começar</a><a href="#passos">Como fazer</a><a href="#jeitos">3 partes</a><a href="#custos">Quanto custa</a><a href="#comecar">Pegue o kit</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
@@ -677,7 +676,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <tr><th>Salário</th><td data-c="A favor do diploma">em média, mais que o dobro do ensino médio (OCDE, 2026)</td><td data-c="Contra a ilusão">a vantagem caiu de 152% em 2012 para 126% em 2024 (FGV, outra medida)</td></tr>
 <tr><th>Vaga</th><td data-c="A favor do diploma">6 em cada 10 estão em vaga de nível superior</td><td data-c="Contra a ilusão">39,4% estão em vaga que em geral não exige (dado de 2022)</td></tr>
 <tr><th>Terminar</th><td data-c="A favor do diploma">10,6 milhões de matrículas, um recorde</td><td data-c="Contra a ilusão">65% desistiram na rede privada e 54% na pública (turmas de 2016 a 2025)</td></tr>
-</tbody></table></div><p>São médias, e mudam muito por curso. As datas e as fontes estão na <a href="https://github.com/inematds/universidade-2030/blob/main/fichas/FONTES.md" target="_blank" rel="noopener">ficha de fontes</a>.</p></details>
+</tbody></table></div><p>São médias, e mudam muito por curso. As datas e as fontes estão na <a href="https://github.com/linnoff88-dev/arckhe-universidade-2030/blob/main/fichas/FONTES.md" target="_blank" rel="noopener">ficha de fontes</a>.</p></details>
 <details><summary>Como seria uma universidade feita para 2030?</summary><div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Hoje</th><th>O que imaginamos</th></tr></thead><tbody>
 <tr><th>Curso de quatro a seis anos</th><td data-c="O que imaginamos">formação contínua, em módulos</td></tr>
 <tr><th>Grade fixa</th><td data-c="O que imaginamos">currículo que muda com o aluno</td></tr>
@@ -690,7 +689,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <tr><th>Laboratório de informática</th><td data-c="O que imaginamos">laboratório de agentes e robótica</td></tr>
 <tr><th>Mensalidade até a formatura</th><td data-c="O que imaginamos">aprendizagem pela vida toda</td></tr>
 </tbody></table></div></details>
-<details><summary>O que fica para depois do último degrau?</summary><p>O raio-x vai até o AL5, em que a IA cuida e chama você. O INEMA trabalha com a hipótese de mais dois: no <b>AL6</b>, a IA propõe melhorias no próprio trabalho; no <b>AL7</b>, ela faz a melhoria e prova que funcionou. Quem manda e quem para continua sendo uma pessoa.</p></details>
+<details><summary>O que fica para depois do último degrau?</summary><p>O raio-x vai até o AL5, em que a IA cuida e chama você. O ARCKHÉ AI trabalha com a hipótese de mais dois: no <b>AL6</b>, a IA propõe melhorias no próprio trabalho; no <b>AL7</b>, ela faz a melhoria e prova que funcionou. Quem manda e quem para continua sendo uma pessoa.</p></details>
 </div>
 <p class="analogia"><b>Como no dia a dia:</b> é tirar a carteira de motorista e já ir dirigindo com alguém experiente ao lado.</p>
 <p class="guarde"><span>Guarde isto</span> O diploma abre a porta. O que você construiu faz a pessoa pedir para você ficar.</p>
@@ -743,7 +742,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <tr><th>3 · O cliente com IA</th><td data-c="O que muda">quem paga também tem IA</td><td data-c="O que você faz">vende o resultado e a responsabilidade</td></tr>
 </tbody></table></div>
 <h3>Quanto cada curso é pressionado a mudar</h3>
-<p class="sub">É a avaliação do INEMA, não uma medição. Pressão alta quer dizer que o trabalho e o ensino vão mudar, não que a profissão acaba.</p>
+<p class="sub">É a avaliação do ARCKHÉ AI, não uma medição. Pressão alta quer dizer que o trabalho e o ensino vão mudar, não que a profissão acaba.</p>
 <div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Pressão</th><th>Cursos</th></tr></thead><tbody>
 <tr><th>Muito alta</th><td data-c="Cursos">Administração, Ciências contábeis, Marketing, Publicidade, Jornalismo, Sistemas de informação, Direito, Design</td></tr>
 <tr><th>Alta</th><td data-c="Cursos">Engenharia, Arquitetura, Medicina, Agronomia, Psicologia</td></tr>
@@ -785,7 +784,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <li><div><strong>A IA é proibida ou ignorada</strong><span>e o mercado que espera por você já usa.</span></div></li></ul></div>
 </div>
 <p class="analogia"><b>Como no dia a dia:</b> duas chaves abrem mais portas do que uma.</p>
-<details class="doze"><summary>Ver as 12 perguntas para levar à faculdade</summary><ol><li>Dos formados há um ou dois anos, quantos trabalham na área? Como vocês sabem?</li><li>Quantos alunos que começam terminam o curso, e em quanto tempo?</li><li>Quanto vou pagar até a formatura, com reajuste, taxa e material?</li><li>Em que semestre começo a atender, construir ou praticar de verdade?</li><li>O estágio é garantido por convênio ou eu procuro sozinho?</li><li>Posso usar um projeto real como trabalho de conclusão?</li><li>Qual é a regra para usar IA nos trabalhos e nas provas? Está escrita?</li><li>Como o professor sabe que eu aprendi, e não só entreguei?</li><li>O que mudou no curso nos últimos 12 meses por causa da IA?</li><li>A profissão exige registro? O curso é reconhecido e me dá direito a ele?</li><li>Se eu quiser parar no meio, saio com algum certificado que vale?</li><li>Depois de formado, posso voltar para atualizar uma parte, sem fazer outro curso inteiro?</li></ol><p class="mut">A <a href="https://github.com/inematds/universidade-2030/blob/main/fichas/PERGUNTAS.md" target="_blank" rel="noopener">ficha completa</a> mostra como ler as respostas.</p></details>
+<details class="doze"><summary>Ver as 12 perguntas para levar à faculdade</summary><ol><li>Dos formados há um ou dois anos, quantos trabalham na área? Como vocês sabem?</li><li>Quantos alunos que começam terminam o curso, e em quanto tempo?</li><li>Quanto vou pagar até a formatura, com reajuste, taxa e material?</li><li>Em que semestre começo a atender, construir ou praticar de verdade?</li><li>O estágio é garantido por convênio ou eu procuro sozinho?</li><li>Posso usar um projeto real como trabalho de conclusão?</li><li>Qual é a regra para usar IA nos trabalhos e nas provas? Está escrita?</li><li>Como o professor sabe que eu aprendi, e não só entreguei?</li><li>O que mudou no curso nos últimos 12 meses por causa da IA?</li><li>A profissão exige registro? O curso é reconhecido e me dá direito a ele?</li><li>Se eu quiser parar no meio, saio com algum certificado que vale?</li><li>Depois de formado, posso voltar para atualizar uma parte, sem fazer outro curso inteiro?</li></ol><p class="mut">A <a href="https://github.com/linnoff88-dev/arckhe-universidade-2030/blob/main/fichas/PERGUNTAS.md" target="_blank" rel="noopener">ficha completa</a> mostra como ler as respostas.</p></details>
 </div>
 <div class="questao">
 <h3 class="q-tit"><span>2</span>O robô vai ser mais barato que uma pessoa?</h3>
@@ -848,7 +847,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <li><div><strong>Vinte minutos</strong><span>para olhar as tarefas com calma, de preferência com alguém da área.</span></div></li>
 <li><div><strong>Uma pessoa real para ajudar</strong><span>O projeto de 90 dias é para alguém, não para a gaveta.</span></div></li></ul></div>
 <div class="bloco"><h3>O kit não promete</h3><ul class="lista">
-<li><div><strong>Prever o futuro da sua profissão</strong><span>Ele organiza a conversa. As respostas de partida são do INEMA e você corrige.</span></div></li>
+<li><div><strong>Prever o futuro da sua profissão</strong><span>Ele organiza a conversa. As respostas de partida são do ARCKHÉ AI e você corrige.</span></div></li>
 <li><div><strong>Emprego ou renda</strong><span>Projeto ajuda a mostrar o que você sabe, e só.</span></div></li>
 <li><div><strong>Trocar o diploma</strong><span>Profissão regulamentada continua pedindo curso e registro.</span></div></li></ul></div>
 </div>
@@ -894,13 +893,13 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 4. Proponha um projeto de 90 dias para ajudar uma pessoa real, dividido em 12 semanas, com uma entrega por semana e como eu provo que aprendi sem a IA do lado.
 5. Diga o que eu não posso fazer sem diploma, registro ou supervisão.
 Não invente dados do mercado: se citar número, diga a fonte e a data. Previsão é previsão, não fato. Não me mande largar o curso nem prometa emprego ou renda.
-Se você conseguir abrir links, o método está em https://github.com/inematds/universidade-2030</pre>
+Se você conseguir abrir links, o método está em https://github.com/linnoff88-dev/arckhe-universidade-2030</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Quer só ver?</h3><p class="mut">Abra o <a href="../raio-x/">Raio-X da Profissão</a> no navegador, sem instalar nada.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não precisa. Se quiser a pasta inteira, o repositório é <a href="https://github.com/inematds/universidade-2030" target="_blank" rel="noopener">github.com/inematds/universidade-2030</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Os arquivos estão no <a href="https://github.com/inematds/universidade-2030/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/universidade-2030/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não precisa. Se quiser a pasta inteira, o repositório é <a href="https://github.com/linnoff88-dev/arckhe-universidade-2030" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-universidade-2030</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os arquivos estão no <a href="https://github.com/linnoff88-dev/arckhe-universidade-2030/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/linnoff88-dev/arckhe-universidade-2030/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -920,7 +919,7 @@ Se você conseguir abrir links, o método está em https://github.com/inematds/u
 <div class="numero"><b>3,0%</b><span>de desemprego entre quem tem faculdade no Brasil, contra 5,8% de quem tem ensino médio. Terceiro trimestre de 2026. Não prova que o diploma garante a vaga.</span></div>
 <div class="numero"><b>39,4%</b><span>dos ocupados com faculdade no Brasil estavam em vaga que em geral não exige o diploma. Dado de 2022.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Fontes, lidas em 26/12/2026: <a href="https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf" target="_blank" rel="noopener">Stanford Digital Economy Lab</a> (em inglês), <a href="https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-ai-for-health-information-and-advice/" target="_blank" rel="noopener">KFF</a> (em inglês), <a href="https://biblioteca.ibge.gov.br/visualizacao/periodicos/2421/pnact_2026_3tri.pdf" target="_blank" rel="noopener">IBGE, PNAD Contínua</a> e <a href="https://agenciagov.ebc.com.br/noticias/202612/quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao" target="_blank" rel="noopener">IBGE, pela Agência Gov</a>. A lista completa, com Gates, Musk, Clark, BMW, 1X, MEC, Sydney, NYU e OMS, está em <a href="https://github.com/inematds/universidade-2030/blob/main/fichas/FONTES.md" target="_blank" rel="noopener">Fontes</a>.</p>
+<p class="sub" style="font-size:.93rem">Fontes, lidas em 26/12/2026: <a href="https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf" target="_blank" rel="noopener">Stanford Digital Economy Lab</a> (em inglês), <a href="https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-ai-for-health-information-and-advice/" target="_blank" rel="noopener">KFF</a> (em inglês), <a href="https://biblioteca.ibge.gov.br/visualizacao/periodicos/2421/pnact_2026_3tri.pdf" target="_blank" rel="noopener">IBGE, PNAD Contínua</a> e <a href="https://agenciagov.ebc.com.br/noticias/202612/quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao" target="_blank" rel="noopener">IBGE, pela Agência Gov</a>. A lista completa, com Gates, Musk, Clark, BMW, 1X, MEC, Sydney, NYU e OMS, está em <a href="https://github.com/linnoff88-dev/arckhe-universidade-2030/blob/main/fichas/FONTES.md" target="_blank" rel="noopener">Fontes</a>.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -931,25 +930,25 @@ Se você conseguir abrir links, o método está em https://github.com/inematds/u
 <details><summary>Qual profissão é segura?</summary><p>Nenhuma inteira. Seguras são algumas tarefas: as que pedem presença, confiança, responsabilidade ou registro. Escolha um curso em que elas apareçam cedo.</p></details>
 <details><summary>Já estou no último ano. Ficou tarde?</summary><p>Não. Faça um projeto de 90 dias com um problema da sua área e use o trabalho de conclusão para mostrar algo funcionando.</p></details>
 <details><summary>Meu filho quer fazer um curso com pressão muito alta. Proíbo?</summary><p>Não. Faça o raio-x junto com ele e leve as 12 perguntas à faculdade. Interesse de verdade conta muito para terminar um curso.</p></details>
-<details><summary>Onde eu aprendo o segundo caminho?</summary><p>No inema.club, de graça. O <a href="https://inematds.github.io/profissional-2030/" target="_blank" rel="noopener">Profissional 2030</a> tem uma base e quatro formações, e a <a href="https://inematds.github.io/futuro2028/guia/" target="_blank" rel="noopener">Escada 2028</a> explica os degraus.</p></details>
+<details><summary>Onde eu aprendo o segundo caminho?</summary><p>No arckhe, de graça. O <a href="https://linnoff88-dev.github.io/arckhe-universidade-2030/profissional-2030/" target="_blank" rel="noopener">Profissional 2030</a> tem uma base e quatro formações, e a <a href="https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/" target="_blank" rel="noopener">Escada 2028</a> explica os degraus.</p></details>
 <details><summary>Posso usar a IA no lugar do médico ou do advogado?</summary><p>Use para entender e preparar perguntas. Diagnóstico, remédio, contrato importante e processo precisam de um profissional, que responde pelo que faz.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
 <h2>O que da sua profissão um cliente ainda pagaria para você fazer em 2030?</h2>
-<p>A universidade não acaba em 2030. O que acaba é contar só com ela. O guia e o Raio-X da Profissão são grátis no inema.club, direto na internet.</p>
+<p>A universidade não acaba em 2030. O que acaba é contar só com ela. O guia e o Raio-X da Profissão são grátis no arckhe, direto na internet.</p>
 <div class="cta"><a class="btn" href="../raio-x/">Fazer o raio-x da profissão</a></div>
-<p class="tresv"><a href="#comecar">Copiar o pedido</a> · <a href="https://github.com/inematds/universidade-2030/blob/main/PLAYBOOK.md">Construir do zero (playbook)</a> · <a href="https://github.com/inematds/universidade-2030">O kit no GitHub</a></p>
+<p class="tresv"><a href="#comecar">Copiar o pedido</a> · <a href="https://github.com/linnoff88-dev/arckhe-universidade-2030/blob/main/PLAYBOOK.md">Construir do zero (playbook)</a> · <a href="https://github.com/linnoff88-dev/arckhe-universidade-2030">O kit no GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Universidade 2030 · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/universidade-2030" target="_blank" rel="noopener">GitHub</a>
+    <span>Universidade 2030 · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-universidade-2030" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-universidade-2030" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

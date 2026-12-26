@@ -1,6 +1,6 @@
 # University 2030: you've graduated, but into which profession?
 
-[![University 2030: a graduation cap on an empty office chair](guia/assets/banner-en.jpg)](https://inematds.github.io/universidade-2030/guia/en/)
+[![University 2030: a graduation cap on an empty office chair](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ You want your years in college to turn into work, not just a diploma on the wall
 
 ## 📖 User guide
 
-Full guide: **https://inematds.github.io/universidade-2030/guia/en/** · Career X-ray: **https://inematds.github.io/universidade-2030/raio-x/?l=en** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
+Full guide: **https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/en/** · Career X-ray: **https://linnoff88-dev.github.io/arckhe-universidade-2030/raio-x/?l=en** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
 
 ## Ask your AI to do it with you
 
@@ -22,7 +22,7 @@ I want to take a look at my profession and build a second path alongside college
 4. Propose a 90-day project to help a real person, split into 12 weeks, with one deliverable per week and a way for me to prove I learned it without the AI by my side.
 5. Tell me what I can't do without a degree, a professional license or supervision.
 Don't make up market data: if you quote a number, give the source and the date. A forecast is a forecast, not a fact. Don't tell me to drop out and don't promise a job or income.
-If you can open links, the method is at https://github.com/inematds/universidade-2030
+If you can open links, the method is at https://github.com/linnoff88-dev/arckhe-universidade-2030
 ```
 
 ## How much it costs
@@ -35,7 +35,7 @@ This kit helps you find out what may change in your profession and build a secon
 
 | Piece | What it's for |
 |---|---|
-| [Career X-ray](https://inematds.github.io/universidade-2030/raio-x/?l=en) | 15 degree programs with five tasks each, or your own, with the results in four groups |
+| [Career X-ray](https://linnoff88-dev.github.io/arckhe-universidade-2030/raio-x/?l=en) | 15 degree programs with five tasks each, or your own, with the results in four groups |
 | 90-day project | one for each step with AI, with proof that you learned |
 | Two calculations | person or robot, and how many professionals the market needs |
 | Summary to paste into your AI | carries your answers over to build the plan |
@@ -51,7 +51,7 @@ This kit helps you find out what may change in your profession and build a secon
 There's nothing to install to use it. To change the degree programs or publish your own version, you need Node 20 or newer, with no dependencies. Tested on Linux on December 26, 2026.
 
 ```bash
-git clone https://github.com/inematds/universidade-2030
+git clone https://github.com/linnoff88-dev/arckhe-universidade-2030
 cd universidade-2030
 node montar.mjs                      # combines dados/*.json into raio-x/textos.js
 node --test testes/*.test.mjs        # 11 tests
@@ -79,7 +79,7 @@ Then open `raio-x/index.html` in your browser.
 
 ## Goes well with
 
-- [Professional 2030](https://inematds.github.io/profissional-2030/en/): an open program, with a common core and four training tracks.
-- [2028 Ladder](https://inematds.github.io/futuro2028/guia/en/): the steps from AL1 to AL5.
+- [Professional 2030](https://linnoff88-dev.github.io/arckhe-universidade-2030/profissional-2030/en/): an open program, with a common core and four training tracks.
+- [2028 Ladder](https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/en/): the steps from AL1 to AL5.
 
-[MIT](LICENSE) license. Made at [INEMA.CLUB](https://inema.club).
+[MIT](LICENSE) license. Made at [ARCKHÉ AI](https://arckhe).

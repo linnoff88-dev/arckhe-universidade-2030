@@ -1,6 +1,6 @@
 # Universidad 2030: graduado, pero ¿en qué profesión?
 
-[![Universidad 2030: un birrete de graduación en una silla de oficina vacía](guia/assets/banner-es.jpg)](https://inematds.github.io/universidade-2030/guia/es/)
+[![Universidad 2030: un birrete de graduación en una silla de oficina vacía](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Quieres que los años de universidad se conviertan en trabajo, y no solo en un d
 
 ## 📖 Guía de uso
 
-Guía completa: **https://inematds.github.io/universidade-2030/guia/es/** · Radiografía de la Profesión: **https://inematds.github.io/universidade-2030/raio-x/?l=es** · Construir desde cero: **[PLAYBOOK.es.md](PLAYBOOK.es.md)**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/es/** · Radiografía de la Profesión: **https://linnoff88-dev.github.io/arckhe-universidade-2030/raio-x/?l=es** · Construir desde cero: **[PLAYBOOK.es.md](PLAYBOOK.es.md)**
 
 ## Pídele a tu IA que lo haga contigo
 
@@ -22,7 +22,7 @@ Quiero analizar mi profesión y armar un segundo camino en paralelo a la univers
 4. Propón un proyecto de 90 días para ayudar a una persona real, dividido en 12 semanas, con una entrega por semana y la forma en que demuestro que aprendí sin la IA al lado.
 5. Di qué no puedo hacer sin título, registro profesional o supervisión.
 No inventes datos del mercado: si citas un número, di la fuente y la fecha. Una predicción es una predicción, no un hecho. No me digas que abandone la carrera ni prometas empleo o ingresos.
-Si puedes abrir enlaces, el método está en https://github.com/inematds/universidade-2030
+Si puedes abrir enlaces, el método está en https://github.com/linnoff88-dev/arckhe-universidade-2030
 ```
 
 ## Cuánto cuesta
@@ -35,7 +35,7 @@ Este kit sirve para que descubras qué puede cambiar en tu profesión y armes un
 
 | Pieza | Para qué sirve |
 |---|---|
-| [Radiografía de la Profesión](https://inematds.github.io/universidade-2030/raio-x/?l=es) | 15 carreras con cinco tareas cada una, o la tuya, y el resultado en cuatro grupos |
+| [Radiografía de la Profesión](https://linnoff88-dev.github.io/arckhe-universidade-2030/raio-x/?l=es) | 15 carreras con cinco tareas cada una, o la tuya, y el resultado en cuatro grupos |
 | Proyecto de 90 días | uno para cada peldaño con la IA, con la prueba de que aprendiste |
 | Dos cálculos | persona o robot, y cuántos profesionales necesita el mercado |
 | Resumen para pegar en la IA | lleva tus respuestas para armar el plan |
@@ -51,7 +51,7 @@ Este kit sirve para que descubras qué puede cambiar en tu profesión y armes un
 No hay nada que instalar para usarlo. Para cambiar las carreras o publicar tu versión, necesitas Node 20 o más reciente, sin dependencias. Probado en Linux el 26/12/2026.
 
 ```bash
-git clone https://github.com/inematds/universidade-2030
+git clone https://github.com/linnoff88-dev/arckhe-universidade-2030
 cd universidade-2030
 node montar.mjs                      # une dados/*.json en raio-x/textos.js
 node --test testes/*.test.mjs        # 11 pruebas
@@ -79,7 +79,7 @@ Después, abre `raio-x/index.html` en el navegador.
 
 ## Combina con
 
-- [Profesional 2030](https://inematds.github.io/profissional-2030/es/): programa abierto, con una base común y cuatro formaciones.
-- [Escalera 2028](https://inematds.github.io/futuro2028/guia/es/): los peldaños de AL1 a AL5.
+- [Profesional 2030](https://linnoff88-dev.github.io/arckhe-universidade-2030/profissional-2030/es/): programa abierto, con una base común y cuatro formaciones.
+- [Escalera 2028](https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/es/): los peldaños de AL1 a AL5.
 
-Licencia [MIT](LICENSE). Hecho en [INEMA.CLUB](https://inema.club).
+Licencia [MIT](LICENSE). Hecho en [ARCKHÉ AI](https://arckhe).

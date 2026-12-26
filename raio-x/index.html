@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Raio-X da Profissão — Universidade 2030</title>
 <meta name="description" content="Escolha o curso ou a profissão e veja quais tarefas o cliente já resolve com IA, quais a empresa automatiza e quais continuam com gente. Grátis, no navegador.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c10;--card:#17171e;--tx:#f2f2f5;--mut:#b4b4c0;--ln:#2c2c37;--amb:#FACC15;--link:#FACC15;--sky:#38bdf8;--pro:#cbd5e1;--c1:#f87171;--c2:#fb923c;--c3:#38bdf8;--c4:#4ade80}
-body.light{--bg:#fafaf7;--card:#fff;--tx:#17171e;--mut:#52525e;--ln:#dcdce2;--link:#854d0e;--sky:#0369a1;--pro:#b45309;--c1:#b91c1c;--c2:#c2410c;--c3:#0369a1;--c4:#15803d}
+:root{--bg:#0c0c10;--card:#17171e;--tx:#f2f2f5;--mut:#b4b4c0;--ln:#2c2c37;--amb:#6C67BD;--link:#6C67BD;--sky:#697B93;--pro:#cbd5e1;--c1:#f87171;--c2:#fb923c;--c3:#697B93;--c4:#4ade80}
+body.light{--bg:#fafaf7;--card:#fff;--tx:#17171e;--mut:#52525e;--ln:#dcdce2;--link:#6C67BD;--sky:#697B93;--pro:#b45309;--c1:#b91c1c;--c2:#c2410c;--c3:#697B93;--c4:#15803d}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Inter,sans-serif}
 main,nav{max-width:920px;margin:auto;padding:0 20px}nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-top:16px;font-weight:600}
 nav a{text-decoration:none;color:var(--mut)}nav .e{flex:1}button{font:inherit;cursor:pointer}
@@ -29,7 +30,7 @@ footer{text-align:center;color:var(--mut);padding:20px 20px 50px}:focus-visible{
 </style>
 </head>
 <body>
-<nav><a id="volta" data-t="volta" href="../guia/"></a><span class="e"></span><a href="https://inema.club" target="_blank" rel="noopener" style="color:var(--sky)">INEMA.CLUB</a>-<a href="https://inema.pro" target="_blank" rel="noopener" style="color:var(--pro)">PRO</a>
+<nav><a id="volta" data-t="volta" href="../guia/"></a><span class="e"></span><a href="https://arckhe" target="_blank" rel="noopener" style="color:var(--sky)">ARCKHÉ AI</a>-<a href="https://arckhe.pro" target="_blank" rel="noopener" style="color:var(--pro)">PRO</a>
 <button data-l="pt">PT</button><button data-l="en">EN</button><button data-l="es">ES</button><button id="tema">☀️</button></nav>
 <main>
 <h1 data-t="h1"></h1><p class="m" data-t="sub"></p>
@@ -43,7 +44,7 @@ footer{text-align:center;color:var(--mut);padding:20px 20px 50px}:focus-visible{
 <div class="c"><h2 data-t="p6"></h2><p class="m" data-t="p6d"></p><button class="btn" id="copiar" data-t="copiar"></button> <span id="aviso" role="status"></span><pre id="txt"></pre></div>
 <p class="m" data-t="nota"></p>
 </main>
-<footer><span data-t="fim"></span> <a href="https://inema.club">inema.club</a></footer>
+<footer><span data-t="fim"></span> <a href="https://arckhe">arckhe</a></footer>
 <script src="nucleo.js"></script><script src="textos.js"></script>
 <script>
 const $ = s => document.querySelector(s), R = RaioX, LOC = { pt: 'pt-BR', en: 'en-US', es: 'es-419' };

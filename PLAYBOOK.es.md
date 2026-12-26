@@ -1,6 +1,6 @@
 # Playbook: de la carpeta vacía a la Radiografía de la Profesión
 
-Para quien quiere construir su propia versión, por ejemplo para una escuela, un curso preuniversitario u otra área. Quien solo quiere usarla abre la [radiografía](https://inematds.github.io/universidade-2030/raio-x/?l=es).
+Para quien quiere construir su propia versión, por ejemplo para una escuela, un curso preuniversitario u otra área. Quien solo quiere usarla abre la [radiografía](https://linnoff88-dev.github.io/arckhe-universidade-2030/raio-x/?l=es).
 
 ## El diseño
 

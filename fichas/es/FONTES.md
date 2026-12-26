@@ -1,6 +1,6 @@
 # Fuentes: cada número, la fecha y lo que no demuestra
 
-Leídas el 26/12/2026. Las previsiones están marcadas como previsiones. Lo que es evaluación o ejemplo de INEMA está al final.
+Leídas el 26/12/2026. Las previsiones están marcadas como previsiones. Lo que es evaluación o ejemplo de ARCKHÉ AI está al final.
 
 ## Previsiones, con nombre y fecha
 
@@ -43,6 +43,6 @@ Duración mínima habitual: Administración, 4 años; Derecho e Ingeniería, 5; 
 - [BMW](https://www.press.bmwgroup.com/global/article/detail/T0455864EN): en una prueba en 2025, en EE. UU., el humanoide Figure 02 posicionó chapas para soldadura durante diez meses, en turnos de diez horas. No soldaba.
 - [1X](https://www.1x.tech/order): robot NEO por US$ 20 mil o US$ 499 al mes. La empresa anuncia entregas en EE. UU. a partir de 2026; no confirmamos ninguna entrega a un cliente común.
 
-## Lo que es de INEMA, no una medición
+## Lo que es de ARCKHÉ AI, no una medición
 
-La presión según la carrera, las respuestas iniciales de la radiografía, el escenario de 2027 a 2040, el cálculo del robot (R$ 5.000 y R$ 2.500) y el de los 100 mil profesionales. Los peldaños AL1 a AL5 son de la [Escalera 2028](https://inematds.github.io/futuro2028/guia/es/); AL6 y AL7 son hipótesis.
+La presión según la carrera, las respuestas iniciales de la radiografía, el escenario de 2027 a 2040, el cálculo del robot (R$ 5.000 y R$ 2.500) y el de los 100 mil profesionales. Los peldaños AL1 a AL5 son de la [Escalera 2028](https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/es/); AL6 y AL7 son hipótesis.

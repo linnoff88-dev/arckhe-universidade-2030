@@ -1,6 +1,6 @@
 # Playbook: from an empty folder to the Career X-ray
 
-For anyone who wants to build their own version, for example for a school, a college prep course or another field. If you only want to use it, open the [Career X-ray](https://inematds.github.io/universidade-2030/raio-x/?l=en).
+For anyone who wants to build their own version, for example for a school, a college prep course or another field. If you only want to use it, open the [Career X-ray](https://linnoff88-dev.github.io/arckhe-universidade-2030/raio-x/?l=en).
 
 ## The design
 

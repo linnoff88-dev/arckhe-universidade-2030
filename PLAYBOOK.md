@@ -1,6 +1,6 @@
 # Playbook: da pasta vazia ao Raio-X da Profissão
 
-Para quem quer construir a própria versão, por exemplo para uma escola, um cursinho ou outra área. Quem só quer usar abre o [raio-x](https://inematds.github.io/universidade-2030/raio-x/).
+Para quem quer construir a própria versão, por exemplo para uma escola, um cursinho ou outra área. Quem só quer usar abre o [raio-x](https://linnoff88-dev.github.io/arckhe-universidade-2030/raio-x/).
 
 ## O desenho
 

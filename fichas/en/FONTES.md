@@ -1,6 +1,6 @@
 # Sources: every number, its date and what it doesn't prove
 
-Read on December 26, 2026. Forecasts are marked as forecasts. What is INEMA's own assessment or example is at the end.
+Read on December 26, 2026. Forecasts are marked as forecasts. What is ARCKHÉ AI's own assessment or example is at the end.
 
 ## Forecasts, with name and date
 
@@ -43,6 +43,6 @@ Usual minimum duration: Business Administration, 4 years; Law and Engineering, 5
 - [BMW](https://www.press.bmwgroup.com/global/article/detail/T0455864EN): in a 2025 test in the US, the Figure 02 humanoid positioned sheet metal parts for welding for ten months, in ten-hour shifts. It did not weld.
 - [1X](https://www.1x.tech/order): NEO robot for US$20,000 or US$499 per month. The company advertises deliveries in the US starting in 2026; we have not confirmed delivery to an ordinary customer.
 
-## What is INEMA's own, not measurement
+## What is ARCKHÉ AI's own, not measurement
 
-The pressure by program, the X-ray's starting answers, the 2027 to 2040 scenario, the robot calculation (R$5,000 and R$2,500) and the one about the 100,000 professionals. Steps AL1 to AL5 are from the [2028 Ladder](https://inematds.github.io/futuro2028/guia/en/); AL6 and AL7 are hypotheses.
+The pressure by program, the X-ray's starting answers, the 2027 to 2040 scenario, the robot calculation (R$5,000 and R$2,500) and the one about the 100,000 professionals. Steps AL1 to AL5 are from the [2028 Ladder](https://linnoff88-dev.github.io/arckhe-universidade-2030/guia/en/); AL6 and AL7 are hypotheses.
